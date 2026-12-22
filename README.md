@@ -1,17 +1,26 @@
-# SparSIT — electronics engineering tools
+![SparSIT: 40+ free online calculators and tools, an Altium Designer plugin and lab software for electronics engineers](docs/cover.png)
 
-Electronics engineer from Ukraine 🇺🇦. PCB design, firmware, RF measurements, test stands — and free tools for other engineers.
+# SparSIT: electronics engineering tools
 
-🌐 **[sparsit.com.ua](https://www.sparsit.com.ua)** · 🧩 [GrabCAD](https://grabcad.com/sparsit-1) · 🖨 [Thingiverse](https://www.thingiverse.com/SparSIT)
+Electronics engineer from Ukraine. PCB design, firmware, RF measurements and test stands, plus free tools for other engineers.
 
-## 🛠 Software
+**[sparsit.com.ua](https://www.sparsit.com.ua)** · [GrabCAD](https://grabcad.com/sparsit-1) · [Thingiverse](https://www.thingiverse.com/SparSIT)
 
-| | |
+## Software
+
+| Program | What it does |
 |---|---|
-| **[SparSITAltium](https://github.com/k10serga/SparSITAltium)** | Free Altium Designer 25 plugin: one-click manufacturing outputs from your OutJob, variants, interactive HTML BOM, impedance & trace width, auto-placer · [site](https://www.sparsit.com.ua/tools/altium-sparsit/) |
-| **[SparSIT LAB](https://www.sparsit.com.ua/tools/siglent-lab/)** | Windows lab workstation: Siglent SHA850A analyzer/VNA, SDS1204X-E scope, UT61D+ DMM, HackRF/Pluto SDR, BLDC tools |
+| **[SparSITAltium](https://github.com/k10serga/SparSITAltium)** | Free Altium Designer 25 plugin: manufacturing outputs from your OutJob in one click, project variants, interactive HTML BOM, PCB antennas, impedance and trace width |
+| **[SparSIT LAB](https://github.com/k10serga/SparSIT-LAB)** | Windows lab workstation, free beta: Siglent SHA850A analyzer/VNA, SDS1204X-E scope, UT61D+ multimeter, HackRF and Pluto SDR, BLDC tools |
 
-## 🧮 Free online calculators
+## Open source
+
+| Project | What it does |
+|---|---|
+| **[UTFT-ua](https://github.com/k10serga/UTFT-ua)** | Ukrainian text and ISOCPEUR fonts for the UTFT Arduino display library |
+| **[JkongTelegramm](https://github.com/k10serga/JkongTelegramm)** | Fork of Ramzess-II's ESP32-S3 home battery charge controller: JK BMS, Telegram, web page |
+
+## Free online calculators
 
 All run in the browser, no sign-up — **[full list](https://www.sparsit.com.ua/tools/)**.
 
@@ -27,9 +36,12 @@ All run in the browser, no sign-up — **[full list](https://www.sparsit.com.ua/
 
 **MCU & serial (Web Serial)** — [COM-port terminal](https://www.sparsit.com.ua/tools/serial-terminal/) · [ESP32 flasher](https://www.sparsit.com.ua/tools/serial-terminal/esp32-flasher/) · [Arduino flasher](https://www.sparsit.com.ua/tools/serial-terminal/arduino-flasher/) · [OBD2 ELM327 diagnostics](https://www.sparsit.com.ua/tools/obd2-elm327/) · [Flight log analyzer](https://www.sparsit.com.ua/tools/flight-log-analyzer/)
 
+**Interactive models** — [Power grid in winter](https://www.sparsit.com.ua/tools/power-grid-map/) · [Engine: mixture, altitude, weather](https://www.sparsit.com.ua/tools/engine-mixture-altitude/)
+
 **3D printing** — [Thread generator](https://www.sparsit.com.ua/tools/thread-generator/)
 
 **Crypto (learning)** — [Caesar / ROT13](https://www.sparsit.com.ua/prohramuvannia/shyfr-tsezaria/) · [Vigenère](https://www.sparsit.com.ua/prohramuvannia/shyfr-vizhenera/) · [XOR](https://www.sparsit.com.ua/prohramuvannia/xor-shyfruvannia/) · [AES-256-GCM](https://www.sparsit.com.ua/prohramuvannia/aes-shyfruvannia/) · [RSA](https://www.sparsit.com.ua/prohramuvannia/rsa-shyfruvannia/)
 
 ---
-*Українською: безкоштовні онлайн-калькулятори для електроніки, плати, живлення, ВЧ і 3D-друку — на [sparsit.com.ua/tools](https://www.sparsit.com.ua/tools/).*
+
+**Українською.** Безкоштовні онлайн-калькулятори для електроніки, плат, живлення, ВЧ і 3D-друку: [sparsit.com.ua/tools](https://www.sparsit.com.ua/tools/). Розробка плат на замовлення: [послуги SparSIT](https://www.sparsit.com.ua/posluhy/).
