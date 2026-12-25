@@ -17,7 +17,7 @@ Electronics engineer from Ukraine. PCB design, firmware, RF measurements and tes
 
 | Project | What it does |
 |---|---|
-| **[UTFT-ua](https://github.com/k10serga/UTFT-rus)** | Ukrainian text and ISOCPEUR fonts for the UTFT Arduino display library |
+| **[UTFT-ua](https://github.com/k10serga/UTFT-ua)** | Ukrainian text and ISOCPEUR fonts for the UTFT Arduino display library |
 | **[JkongTelegramm](https://github.com/k10serga/JkongTelegramm)** | Fork of Ramzess-II's ESP32-S3 home battery charge controller: JK BMS, Telegram, web page |
 
 ## Free online calculators
